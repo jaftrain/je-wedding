@@ -193,7 +193,7 @@ function setupPartyScrollReveal() {
    Schedule scroll reveal
    ----------------------------------------------------- */
 function setupScheduleScrollReveal() {
-  const scheduleItems = document.querySelectorAll('.schedule-page .schedule-event, .schedule-page .schedule-header-button');
+  const scheduleItems = document.querySelectorAll('.schedule-page .schedule-event, .schedule-page .schedule-header-button, .schedule-page .schedule-scroll-reveal-left, .schedule-page .schedule-scroll-reveal-right');
   if (scheduleItems.length === 0) return;
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

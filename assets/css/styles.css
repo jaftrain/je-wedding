@@ -1102,19 +1102,34 @@ main {
 
 .schedule-page .schedule-header-button {
   opacity: 0;
-  transform: translateX(var(--schedule-button-shift)) scale(0.98);
-  transition: opacity 0.8s cubic-bezier(0.22, 0.8, 0.26, 1), transform 0.8s cubic-bezier(0.22, 0.8, 0.26, 1);
+  transform: translateX(var(--schedule-button-shift));
   will-change: opacity, transform;
 }
 
 
 .schedule-page .schedule-header-button.is-visible {
   opacity: 1;
-  transform: translateX(0) scale(1);
+  animation: slideInLeft 1.8s cubic-bezier(0.22, 0.8, 0.26, 1) 0.12s both;
 }
 
 .schedule-header-button-left {
   --schedule-button-shift: -58px;
+}
+
+.schedule-scroll-reveal-left,
+.schedule-scroll-reveal-right {
+  opacity: 0;
+  will-change: opacity, transform;
+}
+
+.schedule-scroll-reveal-left.is-visible {
+  opacity: 1;
+  animation: slideInLeft 1.8s cubic-bezier(0.22, 0.8, 0.26, 1) 0.12s both;
+}
+
+.schedule-scroll-reveal-right.is-visible {
+  opacity: 1;
+  animation: slideInRight 1.8s cubic-bezier(0.22, 0.8, 0.26, 1) 0.12s both;
 }
 
 .schedule-header-button-right {
@@ -2136,7 +2151,9 @@ body.animations-ready .hero-scroll-reveal.is-visible {
   }
 
   .schedule-page .schedule-header-button,
-  .schedule-page .schedule-event {
+  .schedule-page .schedule-event,
+  .schedule-page .schedule-scroll-reveal-left,
+  .schedule-page .schedule-scroll-reveal-right {
     opacity: 1;
     transform: none;
     transition: none;
