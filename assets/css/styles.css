@@ -709,6 +709,26 @@ main {
   font-size: clamp(1.02rem, 2.1vw, 1.28rem);
 }
 
+.travel-airport-copy {
+  max-width: 38rem;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.travel-airport-copy span {
+  display: block;
+}
+
+.travel-airport-copy span + span {
+  margin-top: 0.35rem;
+}
+
+.travel-airport-copy strong {
+  color: #2f241c;
+  font-weight: 700;
+}
+
 .travel-alt {
   margin: 1rem auto 0;
   max-width: 50ch;
@@ -937,6 +957,18 @@ main {
 .schedule-header {
   text-align: center;
   margin-bottom: 1.8rem;
+}
+
+.schedule-disclaimer {
+  width: min(620px, calc(100% - 2rem));
+  margin: 0 0 0.75rem;
+  text-align: center;
+  font-family: "Quattrocento", Georgia, serif;
+  font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #665b52;
 }
 
 .schedule-header-actions {

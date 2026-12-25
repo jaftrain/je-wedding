@@ -279,7 +279,7 @@ function formatCountdownUnit(value, singular, plural) {
 function updateCountdown() {
   if (!countdownElement) return;
 
-  const eventDate = new Date('2028-02-27T00:00:00');
+  const eventDate = new Date('2028-01-30T00:00:00');
   const now = new Date();
 
   if (now >= eventDate) {
