@@ -961,13 +961,14 @@ main {
 
 .schedule-disclaimer {
   width: min(620px, calc(100% - 2rem));
-  margin: 0 auto 0.85rem;
+  margin: 0 auto 1.1rem;
   text-align: center;
+  text-wrap: balance;
   font-family: "Quattrocento", Georgia, serif;
-  font-size: clamp(1.05rem, 2.5vw, 1.25rem);
+  font-size: clamp(1rem, 2vw, 1.15rem);
   font-style: italic;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.45;
   color: #665b52;
   animation-delay: 0.05s;
 }
@@ -1105,6 +1106,7 @@ main {
   transition: opacity 0.8s cubic-bezier(0.22, 0.8, 0.26, 1), transform 0.8s cubic-bezier(0.22, 0.8, 0.26, 1);
   will-change: opacity, transform;
 }
+
 
 .schedule-page .schedule-header-button.is-visible {
   opacity: 1;
@@ -2027,8 +2029,11 @@ body.animations-ready .hero-scroll-reveal.is-visible {
   }
 
   .schedule-disclaimer {
-    width: min(34rem, 100%);
-    margin-bottom: 0.7rem;
+    width: calc(100% - 1.5rem);
+    max-width: 28rem;
+    margin-bottom: 0.85rem;
+    font-size: 0.98rem;
+    line-height: 1.4;
   }
 
   .weekend-overview-list {
