@@ -481,7 +481,7 @@ a {
 main {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 2rem 1.25rem 4rem;
+  padding: 0.35rem 1.25rem 4rem;
 }
 
 .sr-only {
@@ -503,7 +503,7 @@ main {
 }
 
 .party-page main {
-  padding-top: 0;
+  padding-top: 0.35rem;
 }
 
 .travel-page {
@@ -527,7 +527,7 @@ main {
 .faq-layout {
   width: min(1080px, 100%);
   margin: 0 auto;
-  padding: clamp(1rem, 3vw, 2.5rem) 0 4rem;
+  padding: 0 0 4rem;
 }
 
 .faq-header {
@@ -641,7 +641,7 @@ main {
 
 @media (max-width: 800px) {
   .faq-layout {
-    padding: 0.75rem 0 2.5rem;
+    padding: 0 0 2.5rem;
   }
 
   .faq-header {
@@ -668,7 +668,7 @@ main {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  padding: 2rem 0 3rem;
+  padding: 0 0 3rem;
 }
 
 .travel-card {
@@ -677,7 +677,7 @@ main {
   border: 0;
   border-radius: 0;
   box-shadow: none;
-  padding: clamp(1.5rem, 4vw, 3rem);
+  padding: 0 clamp(1.5rem, 4vw, 3rem) clamp(1.5rem, 4vw, 3rem);
   text-align: center;
 }
 
@@ -698,7 +698,7 @@ main {
 .travel-plane {
   display: block;
   width: min(100%, 250px);
-  margin: 0 auto 0.9rem;
+  margin: 0 auto 0.45rem;
   height: auto;
 }
 
@@ -951,7 +951,7 @@ main {
   min-height: calc(100vh - 10rem);
   width: min(860px, 100%);
   margin: 0 auto;
-  padding: 1.5rem 0 2.5rem;
+  padding: 0 0 2.5rem;
 }
 
 .schedule-header {
@@ -961,7 +961,7 @@ main {
 
 .schedule-disclaimer {
   width: min(620px, calc(100% - 2rem));
-  margin: 0 0 0.75rem;
+  margin: 0 auto 0.85rem;
   text-align: center;
   font-family: "Quattrocento", Georgia, serif;
   font-size: clamp(1.05rem, 2.5vw, 1.25rem);
@@ -969,6 +969,126 @@ main {
   font-weight: 700;
   line-height: 1.5;
   color: #665b52;
+  animation-delay: 0.05s;
+}
+
+.weekend-overview {
+  width: min(860px, 100%);
+  margin: 0 auto 2rem;
+}
+
+.weekend-overview > .travel-title {
+  margin: 0 0 1.25rem;
+  animation-delay: 0.12s;
+}
+
+.weekend-overview-item:nth-of-type(1) {
+  animation-delay: 0.22s;
+}
+
+.weekend-overview-item:nth-of-type(2) {
+  animation-delay: 0.34s;
+}
+
+.weekend-overview-item:nth-of-type(3) {
+  animation-delay: 0.46s;
+}
+
+.weekend-overview-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid rgba(77, 59, 45, 0.18);
+  border-bottom: 1px solid rgba(77, 59, 45, 0.18);
+}
+
+.weekend-overview-item {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(190px, 0.7fr) minmax(250px, 1.3fr) minmax(210px, 0.8fr);
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.35rem 0.5rem;
+  border-bottom: 1px solid rgba(77, 59, 45, 0.14);
+  text-align: left;
+}
+
+.weekend-overview-item:last-child {
+  border-bottom: 0;
+}
+
+.weekend-overview-copy h3 + .weekend-overview-location {
+  margin-bottom: 0.5rem;
+}
+
+.weekend-overview-item p {
+  margin: 0.35rem 0 0;
+  color: #4f463f;
+  line-height: 1.45;
+}
+
+.weekend-overview-item .weekend-overview-location {
+  margin-top: 0.15rem;
+  color: #665b52;
+  font-size: 1rem;
+}
+
+.weekend-overview-item .weekend-overview-date {
+  margin: 0;
+  color: #2f241c;
+  font-family: "Quattrocento", Georgia, serif;
+  font-size: clamp(1.55rem, 3.5vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.weekend-overview-item h3 {
+  margin: 0;
+  font-family: "Quattrocento", Georgia, serif;
+  font-size: clamp(1.25rem, 3vw, 1.55rem);
+  line-height: 1.2;
+  color: #2f241c;
+}
+
+.weekend-overview-copy h3:not(:first-child) {
+  margin-top: 0.8rem;
+}
+
+.weekend-overview-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.55rem;
+}
+
+.weekend-overview-actions .weekend-directions-link {
+  width: 100%;
+  margin-top: 0;
+}
+
+.weekend-directions-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid rgba(77, 59, 45, 0.28);
+  border-radius: 999px;
+  background: #fff;
+  color: #2f241c;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.weekend-directions-link:hover,
+.weekend-directions-link:focus-visible {
+  background: #f8f5f1;
+  transform: translateY(-1px);
 }
 
 .schedule-header-actions {
@@ -1094,8 +1214,11 @@ main {
 
 .schedule-event-location {
   margin: 0.35rem 0 0;
-  font-size: 0.95rem;
-  color: #6a6259;
+  font-size: clamp(1.15rem, 2.1vw, 1.35rem);
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: 0.03em;
+  color: #2f241c;
 }
 
 
@@ -1394,7 +1517,7 @@ main {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 2rem 1.25rem 3rem;
+  padding: 0 1.25rem 3rem;
 }
 
 .hero-minimal .hero-copy {
@@ -1678,6 +1801,7 @@ body:not(.animations-ready) .hero-date,
 body:not(.animations-ready) .hero-location,
 body:not(.animations-ready) .hero-rsvp,
 body:not(.animations-ready) .countdown,
+body:not(.animations-ready) .schedule-disclaimer,
 body:not(.animations-ready) .travel-animate-left,
 body:not(.animations-ready) .travel-animate-right {
   animation-play-state: paused !important;
@@ -1886,16 +2010,49 @@ body.animations-ready .hero-scroll-reveal.is-visible {
 
   .travel-layout {
     min-height: auto;
-    padding: 0.9rem 0 1.5rem;
+    padding: 0 0 1.5rem;
   }
 
   .schedule-layout {
     min-height: auto;
-    padding: 0.8rem 0 1.2rem;
+    padding: 0 0 1.2rem;
   }
 
   .schedule-header {
     margin-bottom: 1.1rem;
+  }
+
+  .weekend-overview {
+    margin-bottom: 1.3rem;
+  }
+
+  .schedule-disclaimer {
+    width: min(34rem, 100%);
+    margin-bottom: 0.7rem;
+  }
+
+  .weekend-overview-list {
+    gap: 0;
+  }
+
+  .weekend-overview-item {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+    padding: 1.25rem 0.75rem;
+    text-align: center;
+  }
+
+  .weekend-overview-item .weekend-overview-date {
+    font-size: clamp(1.75rem, 9vw, 2.35rem);
+  }
+
+  .weekend-overview-actions {
+    width: min(280px, 100%);
+    margin: 0 auto;
+  }
+
+  .weekend-directions-link {
+    width: 100%;
   }
 
   .schedule-header-actions {
