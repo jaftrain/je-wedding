@@ -1305,6 +1305,10 @@ main {
   margin-top: 0;
 }
 
+.schedule-event-icon-shul {
+  height: auto;
+}
+
 .schedule-event-title {
   margin: 0;
   font-size: clamp(1.45rem, 3.2vw, 1.95rem);
